@@ -110,6 +110,7 @@ Read these before you send anything. Most "my emails go to spam" problems come b
 
 Bounces hurt a new domain fast. Verify every list before it goes into a sequence.
 
+- [FairValid](https://fairvalid.com) - Verify individual addresses or bulk lists through a web app or API, with catch-all and unknown results kept separate.
 - [NeverBounce](https://neverbounce.com/)
 - [ZeroBounce](https://www.zerobounce.net/)
 - [MillionVerifier](https://www.millionverifier.com/) - Cheap at higher volumes.
