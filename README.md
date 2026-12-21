@@ -107,6 +107,7 @@ Bounces hurt a new domain fast. Verify every list before it goes into a sequence
 - [ZeroBounce](https://www.zerobounce.net/)
 - [MillionVerifier](https://www.millionverifier.com/) - Cheap at higher volumes.
 - [Bouncer](https://www.usebouncer.com/)
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server with a verify_email tool that labels each address verified, catch-all, unknown or invalid, with a checked_at date.
 
 ## Guides
 
