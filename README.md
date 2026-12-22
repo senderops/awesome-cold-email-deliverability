@@ -46,6 +46,7 @@ Read these before you send anything. Most "my emails go to spam" problems come b
 - [Gmail sender guidelines](https://support.google.com/mail/answer/81126) - Google's rules for sending to Gmail. The section for bulk senders (5,000+ messages a day) is where people get caught.
 - [Yahoo sender best practices](https://senders.yahooinc.com/best-practices/) - Close to Google's requirements. Read it once.
 - [M3AAWG published documents](https://www.m3aawg.org/published-documents) - Industry best practice papers. Dry, but a lot of the rules above started here.
+- [MailAuthLab bounce codes](https://threebotsonebox.github.io/mailauthlab/bounce-codes/) - Free table of 26 Gmail, Yahoo/AOL and Outlook.com rejection codes (5.7.26, 5.7.515, TS/PH/SC etc.), each with a plain-English line and a link to a longer guide that cites the provider's own pages.
 
 ## SPF, DKIM and DMARC
 
