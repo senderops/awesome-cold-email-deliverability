@@ -28,6 +28,7 @@ For running sequences across many mailboxes, with sending limits and rotation.
 - [Instantly](https://instantly.ai/)
 - [Smartlead](https://www.smartlead.ai/)
 - [lemlist](https://www.lemlist.com/)
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first sales engagement platform with Research Tables, 5-provider verified email/mobile waterfall enrichment, multichannel sequences (email, LinkedIn, parallel dialer) with human-in-the-loop approval before outreach goes out, and 2-way Attio & HubSpot sync.
 
 ## Email warmup and deliverability tools
 
