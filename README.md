@@ -28,6 +28,7 @@ For running sequences across many mailboxes, with sending limits and rotation.
 - [Instantly](https://instantly.ai/)
 - [Smartlead](https://www.smartlead.ai/)
 - [lemlist](https://www.lemlist.com/)
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach software for B2B lead generation agencies, with campaigns, sequences and a unified inbox.
 
 ## Email warmup and deliverability tools
 
