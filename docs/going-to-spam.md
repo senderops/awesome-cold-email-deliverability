@@ -26,7 +26,7 @@ If you send enough to Gmail users to have data, look at domain reputation and sp
 
 ## 4. Placement test
 
-Run a test through [GlockApps](https://glockapps.com/) or [mail-tester](https://www.mail-tester.com/) using the exact email from the campaign. That tells you whether it's every provider or just one. Gmail-only and Outlook-only problems usually have different causes.
+Run a test through [GlockApps](https://glockapps.com?fpr=saurav-e7d6bd){:rel="sponsored nofollow"} (affiliate link) or [mail-tester](https://www.mail-tester.com/) using the exact email from the campaign. That tells you whether it's every provider or just one. Gmail-only and Outlook-only problems usually have different causes.
 
 ## 5. The list
 

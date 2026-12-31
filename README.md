@@ -26,7 +26,7 @@ For running sequences across many mailboxes, with sending limits and rotation.
 
 - [Saleshandy](https://www.saleshandy.com/?via=senderops)
 - [Instantly](https://instantly.ai/)
-- [Smartlead](https://www.smartlead.ai/)
+- [Smartlead](https://smartlead.ai/?via=senderops)
 - [lemlist](https://www.lemlist.com/)
 
 ## Email warmup and deliverability tools
@@ -96,7 +96,7 @@ Read these before you send anything. Most "my emails go to spam" problems come b
 ## Inbox placement testing
 
 - [mail-tester](https://www.mail-tester.com/) - Send one email, get a score with a breakdown. A few free tests a day.
-- [GlockApps](https://glockapps.com/) - Seed list test across Gmail, Outlook, Yahoo and others. Shows inbox, spam or missing for each provider.
+- [GlockApps](https://glockapps.com?fpr=saurav-e7d6bd) - Seed list test across Gmail, Outlook, Yahoo and others. Shows inbox, spam or missing for each provider.
 - [MailReach spam test](https://www.mailreach.co/) - Seed list test, similar idea.
 
 ## Email verification
@@ -106,7 +106,7 @@ Bounces hurt a new domain fast. Verify every list before it goes into a sequence
 - [NeverBounce](https://neverbounce.com/)
 - [ZeroBounce](https://www.zerobounce.net/)
 - [MillionVerifier](https://www.millionverifier.com/) - Cheap at higher volumes.
-- [Bouncer](https://www.usebouncer.com/)
+- [Bouncer](https://withlove.usebouncer.com/w3jcpqskxh2w)
 
 ## Guides
 
@@ -120,7 +120,7 @@ Written up on the site:
 
 ## Disclosure
 
-The TrulyInbox, Saleshandy and Warmy links above are affiliate links, so I may earn a commission if you sign up through them. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
+The TrulyInbox, Saleshandy, Warmy, Smartlead, GlockApps and Bouncer links above are affiliate links, so I may earn a commission if you sign up through them. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
 
 ## Contributing
 
